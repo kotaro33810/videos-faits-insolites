@@ -60,3 +60,7 @@ Prompt type à adapter par thème : animal mignon en animation 3D claire, décor
 L'utilisateur n'a que son téléphone, pas de PC. Il veut générer beaucoup de vidéos sans tokens et sans dépenser d'argent, en utilisant éventuellement d'autres outils tout en gardant Muse pour suivre le projet en parallèle. Réalité expliquée le 12 décembre 2026 : illimité gratuit en ligne n'existe pas, les outils gratuits donnent des crédits quotidiens souvent avec filigrane ; le local illimité demanderait un PC avec carte graphique, qu'il n'a pas. Organisation proposée : Muse prépare scripts et prompts en lot, l'utilisateur génère les clips gratuits sur son téléphone, renvoie les clips à Muse, qui monte avec voix duo, texte, catalogue, captions et suivi de publication.
 
 Décision du 12 décembre 2026 : l'utilisateur laisse tomber les outils gratuits externes et reste sur une vidéo par jour générée par Muse. Ne pas relancer le kit hippocampe ni les outils externes sans qu'il le redemande.
+
+
+## Nouveau format à partir du 2026-12-12
+L'utilisateur a demandé de remplacer les vidéos animaux programmées par des **histoires de fruits IA** type drama fruit : une histoire différente chaque jour, minimum 1 minute, dialogues familiers (« wesh », « merde », « frère ») sans excès, voix distinctes par personnage, sous-titres synchronisés, musique de fond immersive discrète sous les dialogues. Première vidéo test : banane qui s'évade de prison (`histoire-fruits-banane-prison.mp4`, 60,3 s), produite le 2026-12-12, rien posté.

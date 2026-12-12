@@ -44,3 +44,7 @@ Chaque production planifiée doit mettre à jour cet index et archiver son scrip
 - Toute la vidéo animée, pas un montage d'images fixes
 - Format vertical TikTok 720×1280, au moins 1 minute
 - Publication en attente : l'utilisateur préfère attendre avant de poster (11 décembre 2026)
+
+
+## Nouveau format à partir du 2026-12-12
+L'utilisateur a demandé de remplacer les vidéos animaux programmées par des **histoires de fruits IA** type drama fruit : une histoire différente chaque jour, minimum 1 minute, dialogues familiers (« wesh », « merde », « frère ») sans excès, voix distinctes par personnage, sous-titres synchronisés, musique de fond immersive discrète sous les dialogues. Première vidéo test : banane qui s'évade de prison (`histoire-fruits-banane-prison.mp4`, 60,3 s), produite le 2026-12-12, rien posté.
