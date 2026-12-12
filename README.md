@@ -1,2 +1,43 @@
-# videos-faits-insolites
-Scripts, prompts et catalogue des vidéos faits insolites (texte uniquement)
+# Vidéos faits insolites — archive
+
+Archive des vidéos TikTok générées avec Muse pour kotaroensolo. Aucune vidéo n'a été postée sans sa décision.
+
+## Comment retrouver une vidéo
+
+Demande simplement à Muse, par exemple : « Renvoie-moi la vidéo axolotl full animation » ou « Renvoie-moi la pieuvre ». Muse connaît les noms de fichiers ci-dessous et peut te renvoyer la vidéo dans le chat.
+
+Les fichiers MP4 sont stockés dans l'espace Muse, dans `workspace/imagine_media/` pour les vidéos déjà générées, et dans `workspace/goals/vid-os-faits-insolites-full-animation/files/` pour les vidéos full animation planifiées. Ce dépôt GitHub archive les scripts, captions, sources et cet index, car le connecteur GitHub de Muse ne peut envoyer que des fichiers texte, pas les MP4 binaires.
+
+## Vidéos déjà générées
+
+| Titre | Fichier | Durée | Taille | Sujet |
+|---|---|---:|---:|---|
+| Test métaux 1 minute | `video-test-1-minute-tiktok.mp4` | 60.2 s | 18.0 Mo | Or, argent, cuivre, personnage pelucheux aux lunettes de soleil |
+| Faits insolites v1 - Pieuvre | `faits-insolites-01-pieuvre.mp4` | 66.1 s | 8.8 Mo | 3 cœurs, sang bleu |
+| Faits insolites v1 - Axolotl | `faits-insolites-02-axolotl.mp4` | 78.7 s | 7.1 Mo | Régénération |
+| Faits insolites v1 - Tardigrade | `faits-insolites-03-tardigrade.mp4` | 81.5 s | 5.8 Mo | Cryptobiose, espace |
+| Faits insolites v1 - Crevette-mante | `faits-insolites-04-crevette-mante.mp4` | 76.8 s | 8.6 Mo | Vision, frappe éclair |
+| Faits insolites v1 - Os | `faits-insolites-05-os-corps-humain.mp4` | 84.4 s | 6.1 Mo | 300 os à la naissance, 206 adulte |
+| Faits insolites v2 duo - Pieuvre | `faits-insolites-v2-01-pieuvre.mp4` | 66.0 s | 8.9 Mo | Ça, c'est une pieuvre |
+| Faits insolites v2 duo - Axolotl | `faits-insolites-v2-02-axolotl.mp4` | 76.0 s | 8.0 Mo | Ça, c'est un axolotl |
+| Faits insolites v2 duo - Tardigrade | `faits-insolites-v2-03-tardigrade.mp4` | 78.7 s | 7.2 Mo | Ça, c'est un tardigrade |
+| Faits insolites v2 duo - Crevette-mante | `faits-insolites-v2-04-crevette-mante.mp4` | 77.3 s | 10.3 Mo | Ça, c'est une crevette-mante |
+| Faits insolites v2 duo - Squelette | `faits-insolites-v2-05-os-corps-humain.mp4` | 80.9 s | 7.8 Mo | Ça, c'est ton squelette |
+| Faits insolites FULL ANIMATION - Axolotl | `faits-insolites-full-anim-axolotl.mp4` | 68.2 s | 24.1 Mo | Ça, c'est un axolotl, animé du début à la fin |
+| Faits insolites FULL ANIMATION - Pieuvre | `faits-insolites-full-anim-pieuvre.mp4` | 63.6 s | 33.4 Mo | Ça, c'est une pieuvre, animée du début à la fin |
+
+## Vidéos full animation planifiées
+
+- Dimanche 13 décembre 2026, vers 14 h 26 : le tardigrade — `faits-insolites-full-anim-tardigrade.mp4`
+- Lundi 14 décembre 2026, vers 14 h 26 : la crevette-mante — `faits-insolites-full-anim-crevette-mante.mp4`
+- Mardi 15 décembre 2026, vers 14 h 26 : le squelette — `faits-insolites-full-anim-squelette.mp4`
+
+Chaque production planifiée doit mettre à jour cet index et archiver son script, sa caption et ses sources.
+
+## Style choisi
+
+- Début direct : « Ça, c'est un axolotl. Il est capable de… »
+- Narration en duo : narrateur masculin amical + réaction féminine chaleureuse
+- Toute la vidéo animée, pas un montage d'images fixes
+- Format vertical TikTok 720×1280, au moins 1 minute
+- Publication en attente : l'utilisateur préfère attendre avant de poster (11 décembre 2026)
