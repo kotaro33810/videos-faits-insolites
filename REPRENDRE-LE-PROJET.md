@@ -1,0 +1,27 @@
+# Reprendre le projet « faits insolites » — guide pour toute IA
+
+Ce dépôt public contient tout le contexte texte du projet pour qu'une autre IA puisse reprendre le travail là où il s'est arrêté. Les vidéos MP4 ne sont pas dans ce dépôt : elles sont stockées par Muse, qui peut les renvoyer à l'utilisateur sur demande. Ce dépôt contient les scripts, prompts, captions, sources et le catalogue.
+
+## Lire dans cet ordre
+1. `README.md` — catalogue des vidéos déjà produites (titre, fichier, durée, sujet).
+2. `reprise-et-prompts.md` — état de la série, style choisi, méthode de production, premières répliques exactes, prompts type.
+3. `axolotl-full-animation.md` et `pieuvre-full-animation.md` — exemples complets des deux dernières vidéos (script duo, prompts des 6 clips, caption, sources).
+4. `scripts-v2-duo.md` — scripts duo et faits sourcés des 5 thèmes.
+5. `plan-publication.md` et `compte-tiktok-a-preparer.md` — compte TikTok @animaux.insolite7, bio « 🎬 1 fait insolite par jour », ordre de publication envisagé.
+
+## État au 12 décembre 2026
+- Fait : axolotl full animation (11 déc., 68,2 s) et pieuvre full animation (12 déc., 63,6 s), vertical 720×1280, 6 clips IA enchaînés, voix duo, rien posté.
+- Planifié par Muse, une vidéo par jour vers 14 h 26 CET : tardigrade (13 déc.), crevette-mante (14 déc.), squelette (15 déc.).
+- L'utilisateur préfère attendre avant de poster. Ne rien publier sans son accord explicite sur la vidéo et la caption exactes.
+- Compte TikTok @animaux.insolite7 : bio et photo de profil choisies mais pas encore mises en place (blocages de connexion TikTok) ; nouvel essai prévu le 12 décembre au soir.
+
+## Règles de style non négociables
+- Français, format TikTok vertical 720×1280, au moins 1 minute.
+- Ouverture directe : « Ça, c'est un axolotl. Il est capable de… »
+- Toute la vidéo animée, aucun montage d'images fixes.
+- Narration en duo la moins robotique possible : narrateur masculin amical + réaction féminine chaleureuse, dialogue très parlé, réactions toutes les 10-15 secondes.
+- Faits exacts et nuancés, sources citées, aucun chiffre inventé, aucun texte inventé dans les clips (texte français ajouté au montage).
+- Pas de musique couvrant les voix.
+
+## Ce qu'une autre IA peut faire avec ce dépôt
+Écrire le script et les prompts de la prochaine vidéo, proposer de nouveaux thèmes, préparer captions et hashtags, générer des clips si elle en a la capacité, relire et améliorer un script. Après chaque avancée, mettre à jour le catalogue et ajouter la fiche de la vidéo dans ce dépôt pour que le travail reste reprenable.

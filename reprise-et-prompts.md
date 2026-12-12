@@ -9,7 +9,7 @@ Fichier pour Muse : tout ce qu'il faut pour reprendre la série sans que l'utili
 - Vidéos full animation planifiées : `workspace/goals/vid-os-faits-insolites-full-animation/files/`
 - Scripts, captions, sources : `scripts-v1.md`, `scripts-v2-duo.md`, `axolotl-full-animation.md` dans cette archive ; originaux dans `workspace/imagine_media/faits-insolites-captions.md`, `faits-insolites-v2-captions.md`, `faits-insolites-full-anim-axolotl.md`.
 - Plan de publication : `plan-publication.md` dans cette archive.
-- Cette archive texte locale : `workspace/github-archive/videos-faits-insolites/`, prête à pousser sur GitHub dans un dépôt privé `videos-faits-insolites` de kotaro33810 dès qu'un tel dépôt existe et est sélectionné dans l'app Muse GitHub. Le 11 décembre 2026, la création du dépôt via le connecteur a échoué avec 403 et le connecteur ne peut pousser que du texte UTF-8, pas les MP4. L'utilisateur a dit de tout enregistrer moi-même, GitHub seulement pour les scripts et prompts si utile, surtout pour que Muse s'y retrouve ; ne pas lui redemander de créer le dépôt sauf si nécessaire.
+- Cette archive texte locale : `workspace/github-archive/videos-faits-insolites/`, poussée le 12 décembre 2026 sur le dépôt PUBLIC https://github.com/kotaro33810/videos-faits-insolites, créé par Muse via le site GitHub après les confirmations de l'utilisateur, pour que d'autres IA puissent trouver le projet et reprendre le travail. Le connecteur ne pousse que du texte UTF-8, pas les MP4, qui restent stockés par Muse. Guide de reprise pour toute IA : `REPRENDRE-LE-PROJET.md`.
 
 ## État de la série
 
