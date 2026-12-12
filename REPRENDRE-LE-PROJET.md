@@ -25,3 +25,6 @@ Ce dépôt public contient tout le contexte texte du projet pour qu'une autre IA
 
 ## Ce qu'une autre IA peut faire avec ce dépôt
 Écrire le script et les prompts de la prochaine vidéo, proposer de nouveaux thèmes, préparer captions et hashtags, générer des clips si elle en a la capacité, relire et améliorer un script. Après chaque avancée, mettre à jour le catalogue et ajouter la fiche de la vidéo dans ce dépôt pour que le travail reste reprenable.
+
+## Direction artistique (DA) à conserver
+L'utilisateur veut que toute IA qui reprend le projet garde globalement la même direction artistique que celle déjà utilisée, avec des améliorations possibles mais sans changer l'identité de la série : animation 3D mignonne et claire, animal sympathique et expressif toujours identique d'un clip à l'autre, décor lumineux et coloré cohérent (océan turquoise pour les animaux marins), caméra verticale, mouvements fluides continus, texte français gros et lisible ajouté au montage, ouverture « Ça, c'est… », narration duo. Toute amélioration doit servir la lisibilité, la rétention et la cohérence, pas repartir dans un autre style.
