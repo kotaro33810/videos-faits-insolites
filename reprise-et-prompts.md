@@ -64,3 +64,6 @@ Décision du 12 décembre 2026 : l'utilisateur laisse tomber les outils gratuits
 
 ## Nouveau format à partir du 2026-12-12
 L'utilisateur a demandé de remplacer les vidéos animaux programmées par des **histoires de fruits IA** type drama fruit : une histoire différente chaque jour, minimum 1 minute, dialogues familiers (« wesh », « merde », « frère ») sans excès, voix distinctes par personnage, sous-titres synchronisés, musique de fond immersive discrète sous les dialogues. Première vidéo test : banane qui s'évade de prison (`histoire-fruits-banane-prison.mp4`, 60,3 s), produite le 2026-12-12, rien posté.
+
+### Banane prison v2 (2026-12-12)
+Version améliorée `histoire-fruits-banane-prison-v2.mp4` : 60,65 s, 1080x1920, voix beaucoup plus expressives (banane déterminée, orange paniquée aiguë/rapide, gardien indigné grave), répliques avec exclamations, silences dramatiques, sous-titres resynchronisés, musique immersive discrète, upscale « effet 4K » (lanczos + contraste/saturation/netteté, CRF 17 ; pas du vrai 4K natif). Aucun nouveau clip IA, rien posté. Consigne permanente : dialogues vivants jamais nonchalants, qualité renforcée 1080x1920, personnages cohérents/similaires entre vidéos, y compris pour les autres IA reprenant le projet.

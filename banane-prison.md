@@ -31,3 +31,9 @@ La banane s'évade de prison à la cuillère 🍌🔓 Et la fin... il glisse sur
 
 ## Méthode
 6 clips IA générés par Muse (limite respectée), enchaînés : cellule, creusage à la cuillère, gardien citron, trou ouvert, course sur le toit, chute dans le camion de jus. Banane en tenue orange de prisonnier + casquette sans logo, orange ronde avec feuille, aucun texte ni logo de marque dans les clips. Voix distinctes par personnage (banane, orange, gardien), sous-titres français synchronisés, audio des clips retiré.
+
+## Version 2 — voix expressives + qualité renforcée (2026-12-12)
+- Fichier : `histoire-fruits-banane-prison-v2.mp4`, durée vérifiée 60,65 s, vertical 1080x1920, H.264 + AAC, 74 232 219 octets (environ 70,8 Mio), rien posté, aucun nouveau clip IA généré (mêmes 6 clips sources remontés).
+- Retour utilisateur : intonation trop nonchalante. V2 : voix françaises plus expressives (banane masculine joyeuse/déterminée, orange féminine enthousiaste aiguë en panique, gardien citron masculin indigné grave), répliques légèrement réécrites avec exclamations/répétitions, vitesses 96-122 selon l'émotion, hauteur/volume variés par réplique, silences dramatiques (avant l'ouverture du trou et la chute), sous-titres resynchronisés, musique immersive discrète conservée.
+- Qualité « effet 4K » : upscale propre 720x1280 → 1080x1920 (lanczos), débruitage léger, contraste +8 %, saturation +20 %, netteté renforcée, encodage CRF 17. Honnête : upscale amélioré, pas du vrai 4K natif.
+- Consigne DA pour la suite et les autres IA : dialogues toujours vivants et prononcés (émotions marquées, jamais nonchalants), même qualité renforcée 1080x1920, personnages similaires/cohérents d'une vidéo à l'autre.
