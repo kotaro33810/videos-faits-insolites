@@ -26,6 +26,8 @@ Les fichiers MP4 sont stockés dans l'espace Muse, dans `workspace/imagine_media
 | Faits insolites FULL ANIMATION - Axolotl | `faits-insolites-full-anim-axolotl.mp4` | 68.2 s | 24.1 Mo | Ça, c'est un axolotl, animé du début à la fin |
 | Faits insolites FULL ANIMATION - Pieuvre | `faits-insolites-full-anim-pieuvre.mp4` | 63.6 s | 33.4 Mo | Ça, c'est une pieuvre, animée du début à la fin |
 
+| Faits insolites FULL ANIMATION - Hippocampe (bonus) | `faits-insolites-full-anim-hippocampe.mp4` | 68,0 s | 24,0 Mo | Ça, c'est un hippocampe, le papa porte les bébés ; clips gratuits Google Flow + Dreamina |
+
 ## Vidéos full animation planifiées
 
 - Dimanche 13 décembre 2026, vers 14 h 26 : le tardigrade — `faits-insolites-full-anim-tardigrade.mp4`
