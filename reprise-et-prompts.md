@@ -67,3 +67,6 @@ L'utilisateur a demandé de remplacer les vidéos animaux programmées par des *
 
 ### Banane prison v2 (2026-12-12)
 Version améliorée `histoire-fruits-banane-prison-v2.mp4` : 60,65 s, 1080x1920, voix beaucoup plus expressives (banane déterminée, orange paniquée aiguë/rapide, gardien indigné grave), répliques avec exclamations, silences dramatiques, sous-titres resynchronisés, musique immersive discrète, upscale « effet 4K » (lanczos + contraste/saturation/netteté, CRF 17 ; pas du vrai 4K natif). Aucun nouveau clip IA, rien posté. Consigne permanente : dialogues vivants jamais nonchalants, qualité renforcée 1080x1920, personnages cohérents/similaires entre vidéos, y compris pour les autres IA reprenant le projet.
+
+## Consigne voix (2026-12-12, retour banane prison v3)
+Intonation naturelle comme de vrais humains : conversation réelle, ton parlé du quotidien, émotions présentes mais réalistes et mesurées. Ni nonchalance monotone (v1 rejetée), ni exagération cartoon (v2 rejetée). Voix sobres, vitesses ~98-102, pas de variation artificielle de hauteur/volume, petites hésitations naturelles dans l'écriture. Banane prison v3 : 64,23 s, 1080x1920.

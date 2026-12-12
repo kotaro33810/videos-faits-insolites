@@ -37,3 +37,8 @@ La banane s'évade de prison à la cuillère 🍌🔓 Et la fin... il glisse sur
 - Retour utilisateur : intonation trop nonchalante. V2 : voix françaises plus expressives (banane masculine joyeuse/déterminée, orange féminine enthousiaste aiguë en panique, gardien citron masculin indigné grave), répliques légèrement réécrites avec exclamations/répétitions, vitesses 96-122 selon l'émotion, hauteur/volume variés par réplique, silences dramatiques (avant l'ouverture du trou et la chute), sous-titres resynchronisés, musique immersive discrète conservée.
 - Qualité « effet 4K » : upscale propre 720x1280 → 1080x1920 (lanczos), débruitage léger, contraste +8 %, saturation +20 %, netteté renforcée, encodage CRF 17. Honnête : upscale amélioré, pas du vrai 4K natif.
 - Consigne DA pour la suite et les autres IA : dialogues toujours vivants et prononcés (émotions marquées, jamais nonchalants), même qualité renforcée 1080x1920, personnages similaires/cohérents d'une vidéo à l'autre.
+
+## Version 3 — voix naturelles humaines (2026-12-12)
+- `histoire-fruits-banane-prison-v3.mp4` : 64,23 s, 1080x1920, H.264 + AAC, 76 389 361 octets, rien posté, aucun nouveau clip IA, qualité renforcée conservée.
+- V1 trop nonchalante, v2 cartoon pas aimée : v3 intonation naturelle comme de vrais humains, conversation entre potes, émotions réalistes mesurées. Voix sobres (banane masculine détendue, orange féminine chaude, gardien masculin résonnant), vitesses 98-102, aucune variation artificielle de hauteur/volume, hésitations naturelles dans l'écriture, sous-titres resynchronisés, musique discrète conservée.
+- Consigne permanente : voix naturelles humaines, ni nonchalantes ni cartoon, pour Muse et toute IA reprenant le projet.
