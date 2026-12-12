@@ -16,6 +16,7 @@ Fichier pour Muse : tout ce qu'il faut pour reprendre la série sans que l'utili
 - Axolotl full animation : terminé et livré le 11 décembre 2026, 68,2 s, 720×1280, 6 clips IA enchaînés, duo, pas de musique de fond, rien posté.
 - Pieuvre full animation : terminée le 12 décembre 2026, 63,6 s, 720×1280, H.264 + AAC, 6 clips IA enchaînés, duo, rien posté. MP4 exact : `~/workspace/goals/vid-os-faits-insolites-full-animation/files/faits-insolites-full-anim-pieuvre.mp4` ; résumé/script/caption/sources : `faits-insolites-full-anim-pieuvre.md` (même dossier) et `pieuvre-full-animation.md` dans l'archive texte.
 - Hippocampe full animation (bonus) : terminé le 12 décembre 2026, 68,0 s, 720×1280, H.264 + AAC, monté à partir de 5 clips gratuits Google Flow (50/50 crédits utilisés, sans filigrane visible, légèrement ralentis) + 1 clip gratuit Dreamina en conclusion (60 crédits utilisés, 156 restants affichés, filigrane « AI » et « Dreamina AI » visibles sur ce dernier clip), duo, rien posté. MP4 exact : `~/workspace/goals/vid-os-faits-insolites-full-animation/files/faits-insolites-full-anim-hippocampe.mp4` ; résumé : `faits-insolites-full-anim-hippocampe.md` (même dossier) et `hippocampe-full-animation.md` dans l'archive texte.
+- Paresseux full animation (bonus) : terminé le 12 décembre 2026, 67,2 s, 720×1280, H.264 + AAC, monté à partir de 5 clips gratuits Dreamina de 15,1 s tronqués à 13,4 s chacun (150 crédits utilisés, 6 restants, filigranes « AI » et « Dreamina AI » visibles), duo, rien posté. MP4 exact : `~/workspace/goals/vid-os-faits-insolites-full-animation/files/faits-insolites-full-anim-paresseux.mp4` ; résumé : `faits-insolites-full-anim-paresseux.md` (même dossier) et `paresseux-full-animation.md` dans l'archive texte.
 - Planifiées une par jour vers 14 h 26 CET, livraison dans le chat principal, rien posté :
   - Dimanche 13 décembre 2026 : tardigrade, cron `video-full-anim-tardigrade`, sortie `faits-insolites-full-anim-tardigrade.mp4` + `.md`
   - Lundi 14 décembre 2026 : crevette-mante, cron `video-full-anim-crevette-mante`, sortie `faits-insolites-full-anim-crevette-mante.mp4` + `.md`
@@ -48,6 +49,7 @@ Fichier pour Muse : tout ce qu'il faut pour reprendre la série sans que l'utili
 - Crevette-mante : « Ça, c'est une crevette-mante. Elle voit des couleurs que toi, tu ne vois pas. »
 - Squelette : « Ça, c'est ton squelette. Quand tu es né, tu avais environ trois cents os. »
 - Hippocampe : « Ça, c'est un hippocampe. Et chez lui, c'est le mâle qui porte les bébés. »
+- Paresseux : « Ça, c'est un paresseux. Et sa lenteur, c'est son super-pouvoir. »
 
 ## Prompts / scènes type par clip
 

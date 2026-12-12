@@ -27,6 +27,7 @@ Les fichiers MP4 sont stockés dans l'espace Muse, dans `workspace/imagine_media
 | Faits insolites FULL ANIMATION - Pieuvre | `faits-insolites-full-anim-pieuvre.mp4` | 63.6 s | 33.4 Mo | Ça, c'est une pieuvre, animée du début à la fin |
 
 | Faits insolites FULL ANIMATION - Hippocampe (bonus) | `faits-insolites-full-anim-hippocampe.mp4` | 68,0 s | 24,0 Mo | Ça, c'est un hippocampe, le papa porte les bébés ; clips gratuits Google Flow + Dreamina |
+| Faits insolites FULL ANIMATION - Paresseux (bonus) | `faits-insolites-full-anim-paresseux.mp4` | 67,2 s | 27,4 Mo | Ça, c'est un paresseux, sa lenteur est son super-pouvoir ; clips gratuits Dreamina |
 
 ## Vidéos full animation planifiées
 
