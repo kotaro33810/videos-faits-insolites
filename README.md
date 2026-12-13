@@ -63,3 +63,14 @@ L'utilisateur a demandé de remplacer les vidéos animaux programmées par des *
 
 ### L'avocat boxeur (2026-12-13, bonus 2)
 `histoire-fruits-avocat-boxeur.mp4` : 70,1 s, 1080x1920, rien posté. Avocat costaud mais doux qui refuse de se battre, protège le petit raisin face au citron rival, rattrape le citron avant sa chute, fin touchante (médaille artisanale). Avocat très grand/costaud, débardeur crème, short bleu marine, gants rouges — à varier visiblement pour « L'avocat avocat » (17 décembre) ; petit raisin rond, salopette menthe, casquette orange à l'endroit (différent du raisin rappeur) ; citron grand/fin, peignoir noir et rouge. 6 clips via le générateur intégré (fallback signalé, pas d'outil gratuit en rotation), audio type fraise DJ v3 dès le montage (bruitages synchronisés, musique duckée, voix en retrait). Fiche complète : `avocat-boxeur.md`.
+
+### Bruitages ajoutés aux premières vidéos + fraise DJ v4 (2026-12-13)
+Retour utilisateur : applaudissements de la fraise DJ v3 pas réalistes ; bruitages manquants sur les premières vidéos. Remix audio uniquement, 0 clip régénéré, images/sous-titres identiques, voix légèrement en retrait (~-3 dB), musique duckée, applaudissements réalistes (claps individuels désynchronisés, distances/timbres variés, reverb lieu, jamais de boucle uniforme). Référence audio à jour : fraise DJ v4.
+- `histoire-fruits-fraise-dj-v4.mp4` : 80,6 s — applaudissements/acclamations refaits en foule réaliste. Fiche : `fraise-dj.md`.
+- `histoire-fruits-banane-prison-v4.mp4` : 64,2 s — prison, cuillère, gardien, toit, splash jus. Fiche : `banane-prison.md`.
+- `histoire-fruits-kiwi-ballon-v2.mp4` : 64,0 s — stade, sifflet, ballon, but, ovation. Fiche : `kiwi-ballon.md`.
+- `histoire-fruits-citron-braqueur-v2.mp4` : 64,0 s — banque, coffre, alarme, fuite, sirène. Fiche : `citron-braqueur.md`.
+- `histoire-fruits-pomme-tricheuse-v2.mp4` : 64,0 s — école, crayon, antisèche, trophée, cantine. Fiche : `pomme-tricheuse.md`.
+- `histoire-fruits-banane-livreuse-v2.mp4` : 71,3 s — rue, colis qui fuit, téléphone, vélo, sonnette. Fiche : `banane-livreuse.md`.
+- `histoire-fruits-raisin-rappeur-v2.mp4` : 82,2 s — marché, micro, claps rythmés, ovation, confettis. Fiche : `raisin-rappeur.md`.
+Toutes déposées sur Google Drive (« Vidéo finale - … v2/v4.mp4 »), rien posté.
