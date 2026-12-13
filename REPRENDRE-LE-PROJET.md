@@ -53,3 +53,4 @@ Fins variées : la chute humoristique est appréciée mais pas obligatoire à ch
 
 ## Bruitages obligatoires (retour utilisateur 2026-12-13)
 L'utilisateur trouve l'audio trop plat sans bruitages. Référence validée : « La fraise DJ » v2. Chaque production doit intégrer dès le montage des bruitages synchronisés (ambiance du lieu, pas, portes, foule, sons comiques discrets aux chutes, effets liés à l'action) et une musique immersive qui baisse sous les dialogues (ducking), voix toujours intelligibles en priorité. Voir la section « Version 2 — bruitages » de fraise-dj.md.
+Précision voix (2026-12-13) : après validation des bruitages v2, l'utilisateur a demandé de baisser légèrement les voix. Référence audio à jour : « La fraise DJ » v3 — voix légèrement en retrait par rapport à la v2 (environ -3 dB), toujours intelligibles, bruitages/musique au niveau v2. Appliquer ce réglage aux prochaines productions.
