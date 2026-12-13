@@ -57,3 +57,5 @@ L'utilisateur a demandé de remplacer les vidéos animaux programmées par des *
 
 ### La fraise DJ (2026-12-13)
 `histoire-fruits-fraise-dj.mp4` : 80,6 s, 1080x1920, rien posté. Fraise timide DJ de la fête du verger, melon arrogant qui débranche ses platines, improvisation au rythme des mains, tout le verger danse, fin heureuse. Fraise petite/svelte, casque turquoise, hoodie lavande oversize ; melon trapu/ovale, chemise orange à motifs feuilles, short turquoise, casquette noire à l'envers ; Orange salopette jean, t-shirt jaune, bandana vert — tenues/morphologies variées par rapport aux vidéos précédentes. Fiche complète : `fraise-dj.md`.
+
+**v2 bruitages (2026-12-13)** : `histoire-fruits-fraise-dj-v2.mp4`, remix audio après retour utilisateur (v1 trop plate), 0 clip régénéré, image/voix inchangées, musique dance duckée + bruitages synchronisés (foule, scratch, débranchement, silence gêné, claps, acclamations, confettis). Détail dans `fraise-dj.md`.
