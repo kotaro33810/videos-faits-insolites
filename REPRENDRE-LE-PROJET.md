@@ -47,3 +47,6 @@ Fins variées : la chute humoristique est appréciée mais pas obligatoire à ch
 
 ## Règle personnages (2026-12-13)
 - Quand un personnage revient (Banane, Orange, etc.), varier son outfit à chaque histoire pour éviter l'effet « copié-collé » : vêtements, accessoires et même morphologie peuvent changer (banane plus costaude ou plus grosse, etc.). Même DA et même espèce reconnaissable, mais pas le même personnage cloné. Vaut pour tous les personnages réutilisés. Seule exception : une suite directe peut garder une cohérence plus forte, tout en changeant de tenue si l'histoire s'y prête.
+
+## Rythme 4 vidéos/jour (décidé 2026-12-13)
+- À partir du 2026-12-13 : 4 vidéos/jour vers 10 h 26 (Muse), 12 h 06 (bonus gratuit Dreamina/Flow), 14 h 26 (Muse), 16 h 06 (bonus gratuit rotation Flow/Dreamina/PixVerse/Kling/Hailuo, crédits gratuits uniquement). Histoires supplémentaires : 13 déc. fraise DJ + avocat boxeur ; 14 déc. kiwi détective adjoint + orange marathon ; 15 déc. citron professeur + banane pompier ; 16 déc. poire chanteuse d'opéra + melon gardien de phare ; 17 déc. pêche surfeuse + raisin magicien ; 18 déc. mangue astronaute + fraise maire adjointe. Suite du citron braqueur le 19 déc. vers 10 h 26.
