@@ -51,3 +51,6 @@ L'utilisateur a demandé de remplacer les vidéos animaux programmées par des *
 
 ### La banane livreuse (2026-12-13)
 `histoire-fruits-banane-livreuse.mp4` : 71,3 s, 1080x1920, rien posté. Adresse introuvable, colis qui fuit, client pressé, livraison à temps grâce à Orange, chute humoristique. Banane costaude, gilet turquoise, casquette à l'envers, sac isotherme rouge ; Orange lunettes rondes + écharpe violette. Fiche complète : `banane-livreuse.md`.
+
+### Le raisin rappeur (2026-12-13, bonus)
+`histoire-fruits-raisin-rappeur.mp4` : 82,2 s, 1080x1920, rien posté. Petit raisin timide en battle de rap au marché contre le melon arrogant, fin heureuse. Raisin très petit/mince, casquette rouge trop grande à l'envers, hoodie jaune moutarde oversize, chaîne argentée à pendentif micro, sac banane noir — tenue/morphologie à varier pour « Le raisin devient star » (16 décembre). Fiche complète : `raisin-rappeur.md`.
