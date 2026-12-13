@@ -54,3 +54,6 @@ L'utilisateur a demandé de remplacer les vidéos animaux programmées par des *
 
 ### Le raisin rappeur (2026-12-13, bonus)
 `histoire-fruits-raisin-rappeur.mp4` : 82,2 s, 1080x1920, rien posté. Petit raisin timide en battle de rap au marché contre le melon arrogant, fin heureuse. Raisin très petit/mince, casquette rouge trop grande à l'envers, hoodie jaune moutarde oversize, chaîne argentée à pendentif micro, sac banane noir — tenue/morphologie à varier pour « Le raisin devient star » (16 décembre). Fiche complète : `raisin-rappeur.md`.
+
+### La fraise DJ (2026-12-13)
+`histoire-fruits-fraise-dj.mp4` : 80,6 s, 1080x1920, rien posté. Fraise timide DJ de la fête du verger, melon arrogant qui débranche ses platines, improvisation au rythme des mains, tout le verger danse, fin heureuse. Fraise petite/svelte, casque turquoise, hoodie lavande oversize ; melon trapu/ovale, chemise orange à motifs feuilles, short turquoise, casquette noire à l'envers ; Orange salopette jean, t-shirt jaune, bandana vert — tenues/morphologies variées par rapport aux vidéos précédentes. Fiche complète : `fraise-dj.md`.
