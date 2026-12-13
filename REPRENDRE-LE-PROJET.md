@@ -44,3 +44,6 @@ Fins variées : la chute humoristique est appréciée mais pas obligatoire à ch
 - Les productions citron/pomme programmées le 13 décembre chez Muse d'origine ont été annulées pour éviter les doublons. Programme restant : ananas naufragé + poire détective (14 déc.), mariage de la pastèque + mangue trop mûre (15), raisin star + fraise trahie (16), citrouille maire + avocat avocat (17), pêche en voyage + noix de coco au loto (18), vers 10 h 26 et 12 h 06 CET. Prévoir ensuite la suite du citron braqueur.
 - Leçon : ne jamais nommer un studio/marque dans un prompt (logo incrusté). Toujours « high-quality 3D animation », « no text, no logo, no watermark, no readable signs, no brand ».
 - Rien posté sur TikTok.
+
+## Règle personnages (2026-12-13)
+- Quand un personnage revient (Banane, Orange, etc.), varier son outfit à chaque histoire pour éviter l'effet « copié-collé » : vêtements, accessoires et même morphologie peuvent changer (banane plus costaude ou plus grosse, etc.). Même DA et même espèce reconnaissable, mais pas le même personnage cloné. Vaut pour tous les personnages réutilisés. Seule exception : une suite directe peut garder une cohérence plus forte, tout en changeant de tenue si l'histoire s'y prête.
