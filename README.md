@@ -48,3 +48,6 @@ Chaque production planifiée doit mettre à jour cet index et archiver son scrip
 
 ## Nouveau format à partir du 2026-12-12
 L'utilisateur a demandé de remplacer les vidéos animaux programmées par des **histoires de fruits IA** type drama fruit : une histoire différente chaque jour, minimum 1 minute, dialogues familiers (« wesh », « merde », « frère ») sans excès, voix distinctes par personnage, sous-titres synchronisés, musique de fond immersive discrète sous les dialogues. Première vidéo test : banane qui s'évade de prison (`histoire-fruits-banane-prison.mp4`, 60,3 s), produite le 2026-12-12, rien posté.
+
+### La banane livreuse (2026-12-13)
+`histoire-fruits-banane-livreuse.mp4` : 71,3 s, 1080x1920, rien posté. Adresse introuvable, colis qui fuit, client pressé, livraison à temps grâce à Orange, chute humoristique. Banane costaude, gilet turquoise, casquette à l'envers, sac isotherme rouge ; Orange lunettes rondes + écharpe violette. Fiche complète : `banane-livreuse.md`.
