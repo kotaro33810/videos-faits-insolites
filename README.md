@@ -83,3 +83,15 @@ Toutes déposées sur Google Drive (« Vidéo finale - … v2/v4.mp4 »), rien p
 
 ### La poire détective — Partie 1 (NOUVELLE MÉTHODE bouche animée, 2026-12-14, bonus)
 **v2 resserrée `histoire-fruits-poire-detective-partie1-v2.mp4` : 45,7 s, PRÊTE À POSTER (validation utilisateur en attente, rien posté), 0 clip régénéré, silences morts coupés en tête/queue de chaque clip, audio vérifié (piste audio 45,69 s = vidéo 45,71 s, niveaux par segment identiques à la v1, -14,9 LUFS) ; v1 archivée dialogues espacés, à ne pas poster.** `histoire-fruits-poire-detective.mp4` (v1) : 62,5 s, 1080x1920, rien posté. Gâteau du marché disparu, traces de crème, raisin suspect qui révèle le vrai voleur derrière la poire — cliffhanger Partie 2. 6 clips bouche animée/audio natif, aucun TTS, couverture titrée, sous-titres sur répliques natives, musique mystère + bruitages marché duckés. Clips via le générateur intégré (fallback signalé). Poire trench beige + chapeau marron + loupe ; fraise pâtissière toque/tablier rose ; raisin grappe violette chemise rayée turquoise sans casquette. Déposée sur Drive. Fiche complète : `poire-detective.md`.
+
+### Le kiwi adjoint — Partie 1 (NOUVELLE MÉTHODE bouche animée, 2026-12-14) ✅ PRÊTE À POSTER
+`histoire-fruits-kiwi-adjoint-partie1.mp4` : 44,2 s, 1080x1920, -16,9 LUFS, rien posté (validation utilisateur en attente). Kiwi adjoint de police + poire détective cherchent les graines dorées volées du marché ; les graines tombent de sous le képi du kiwi, qui accuse l'ombre géante d'un pigeon — cliffhanger Partie 2. 6 clips bouche animée/audio natif, aucun TTS, dialogues resserrés, couverture titrée, sous-titres natifs, musique mystère + bruitages duckés. Audio vérifié : 44,20 s = vidéo, aucun segment muet. Fiche complète : `kiwi-adjoint.md`.
+
+### La banane pompier — Partie 1 ⏳ EN ATTENTE DE QUOTA (2026-12-14)
+Non produite : quota vidéo 24 h du générateur intégré épuisé lors de la tentative du 2026-12-14 (~14 h 07 CET), 6 clips refusés, rien posté. Script/prompts/caption prêts, relance dès le quota revenu. Fiche complète : `banane-pompier.md`.
+
+### Le citron professeur — Partie 1 (NOUVELLE MÉTHODE, 2026-12-14) ⏳ EN ATTENTE
+Aucun clip généré : quota vidéo quotidien épuisé le 2026-12-14, aucun contournement ni TTS. Script/prompts prêts, cliffhanger lettre de fermeture de la classe. Fiche complète : `citron-professeur.md`.
+
+### Le mariage de la pastèque — Partie 1 (NOUVELLE MÉTHODE) ⏳ BLOQUÉE quota 2026-12-14
+Tentative le 2026-12-14 vers 14 h 07 CET : 6 clips refusés (`video_daily_budget_exhausted`), aucun MP4, rien posté. Script/prompts/caption conservés dans `mariage-pasteque.md` pour reprise après réinitialisation du quota. Cliffhanger alliances disparues ; réconciliation douce en Partie 2.
