@@ -71,3 +71,6 @@ Applaudissements réalistes obligatoires (retour utilisateur 2026-12-13 sur la f
 
 ## Mise à jour 2026-12-14 — L'ananas naufragé produite
 « L'ananas naufragé » produite le 2026-12-14 au créneau ~10 h 26 CET (66,2 s, 1080x1920, fin en suspens sur une vague géante au moment de prendre la mer, suite possible), déposée sur Drive, rien posté. Fiche : `ananas-naufrage.md`. Coco y est petit/rond, chapeau de paille, chemise corail à fleurs : varier visiblement pour « La noix de coco au loto » (18 décembre). Ne pas refaire cette histoire ; une suite du naufrage est envisageable plus tard si l'utilisateur la demande.
+
+## Mise à jour 2026-12-14 — Banane prison Partie 1 refaite en nouvelle méthode
+« La banane s'évade de prison — Partie 1 » produite le 2026-12-14 en avance (« le plus tôt possible ») : 62,5 s, 1080x1920, 6 clips bouche animée/audio natif, couverture titrée, cliffhanger ombre du gardien, Drive + catalogue à jour, rien posté, statut PRÊTE À POSTER (validation utilisateur en attente). Fiche : `banane-prison-partie1-bouche.md`. Ne pas refaire la Partie 1 ; la Partie 2 (évasion/toit/chute ou capture) reste à produire quand l'utilisateur la demandera/programmera. Anciennes versions TTS banane prison : à ne pas poster.
