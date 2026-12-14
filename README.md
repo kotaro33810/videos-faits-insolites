@@ -74,3 +74,6 @@ Retour utilisateur : applaudissements de la fraise DJ v3 pas réalistes ; bruita
 - `histoire-fruits-banane-livreuse-v2.mp4` : 71,3 s — rue, colis qui fuit, téléphone, vélo, sonnette. Fiche : `banane-livreuse.md`.
 - `histoire-fruits-raisin-rappeur-v2.mp4` : 82,2 s — marché, micro, claps rythmés, ovation, confettis. Fiche : `raisin-rappeur.md`.
 Toutes déposées sur Google Drive (« Vidéo finale - … v2/v4.mp4 »), rien posté.
+
+### L'ananas naufragé (2026-12-14)
+`histoire-fruits-ananas-naufrage.mp4` : 66,2 s, 1080x1920, rien posté. Ananas naufragé sur une île déserte, noix de coco râleuse, construction d'un radeau, départ en mer et vague géante — fin en suspens, suite possible. Ananas grand/élancé, chemise turquoise déchirée, bandana rouge ; Coco petit/rond, chapeau de paille, chemise corail à fleurs — à varier visiblement pour « La noix de coco au loto » (18 décembre). 6 clips IA, voix naturelles type banane prison v3, bruitages d'île synchronisés + musique tropicale duckée + voix en retrait (référence fraise DJ v3/v4). Déposée sur Drive. Fiche complète : `ananas-naufrage.md`.
