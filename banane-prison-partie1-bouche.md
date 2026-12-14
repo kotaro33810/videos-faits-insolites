@@ -24,3 +24,6 @@
 
 ## Caption proposée
 La banane s'évade de prison... à la cuillère 🍌🥄 Partie 1 — le trou est ouvert, mais qui arrive derrière lui ? 😱 Abonne-toi pour la Partie 2 ! #dramafruit #fruitstory #iafruit #tiktokfrance #pourtoi
+
+## v2 dialogues resserrés (2026-12-14, retour utilisateur)
+L'utilisateur a validé la nouvelle méthode (« nettement mieux, il n'y a pas photo ») mais trouvait les dialogues légèrement trop espacés (le camarade mettait un moment avant de répondre). v2 `histoire-fruits-banane-prison-partie1-bouche-v2.mp4` : **45,4 s** (vs 62,5 s), 1080x1920, silences morts coupés en tête/queue de chaque clip au montage, aucun clip régénéré, bouches synchronisées et audio natif intacts, sous-titres/musique/bruitages recalés. **Statut : PRÊTE À POSTER (v2)** ; la v1 bouche animée est archivée, à ne pas poster. Drive v2 : https://drive.google.com/file/d/17jCzHRbZRz6Tdy0dAhO_EeY0yMi5MoxD/view?usp=drivesdk
