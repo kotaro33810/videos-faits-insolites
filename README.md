@@ -95,3 +95,6 @@ Aucun clip généré : quota vidéo quotidien épuisé le 2026-12-14, aucun cont
 
 ### Le mariage de la pastèque — Partie 1 (NOUVELLE MÉTHODE) ⏳ BLOQUÉE quota 2026-12-14
 Tentative le 2026-12-14 vers 14 h 07 CET : 6 clips refusés (`video_daily_budget_exhausted`), aucun MP4, rien posté. Script/prompts/caption conservés dans `mariage-pasteque.md` pour reprise après réinitialisation du quota. Cliffhanger alliances disparues ; réconciliation douce en Partie 2.
+
+### L'orange marathon — Partie 1 (NOUVELLE MÉTHODE bouche animée, 2026-12-14, bonus 2) ✅ PRÊTE À POSTER
+`histoire-fruits-orange-marathon-partie1.mp4` : 43,9 s resserrées, 1080x1920, -16,0 LUFS, rien posté (validation utilisateur en attente). L'orange court le marathon honnêtement, le citron triche en scooter, traces de pneus découvertes trop tard — cliffhanger Partie 2 (victoire honnête à produire). 6 clips bouche animée/audio natif, aucun TTS, dialogues resserrés, couverture titrée, sous-titres natifs, musique sport + bruitages duckés. Clips via le générateur intégré (fallback signalé). Audio vérifié : 43,904 s = vidéo 43,900 s, aucun segment muet. Drive : https://drive.google.com/file/d/1B6huHPPO0N5H3WoHug-mdLLRH9Br-cIp/view?usp=drivesdk. Fiche complète : `orange-marathon.md`.
